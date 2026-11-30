@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.caja-color-1,
+.caja-color-2 {
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+  border: 1px solid #fff;
+}
+
+.caja-color-1 {
+  background-color: #d7d8d8;
+}
+
+.caja-color-2 {
+  background-color: #a9dfb4;
+}
+
+h2 {
+  margin: 0;
+}
+
+/* Cambia el color al pasar el cursor por el botón. */
+.ejemplo:hover {
+  color: #fff;
+  background-color: #1e5930;
+  border-color: #1e5930;
+}
+
+/* Marca el botón al navegar con la tecla Tab. */
+.ejemplo:focus-visible {
+  outline: 3px solid #143c20;
+  outline-offset: 4px;
+}
+
+/* Desplaza el botón mientras está presionado. */
+.ejemplo:active {
+  transform: translateY(2px);
+}
+
+/* Aplica otro verde a las cajas 1, 4, 7, 10 y 13. */
+.caja-color-2:nth-of-type(3n + 1) {
+  background-color: #c9eccf;
+}
